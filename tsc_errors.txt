@@ -1,0 +1,29 @@
+﻿src/components/courses/CourseArchiveMain.tsx(6,8): error TS1192: Module '"C:/agntix-nextjs/src/hooks/useHoverEffect"' has no default export.
+src/components/portfolio/FashionStudioPortfolio.tsx(9,68): error TS2345: Argument of type 'string | number' is not assignable to parameter of type 'number'.
+  Type 'string' is not assignable to type 'number'.
+src/components/portfolio/FashionStudioPortfolio.tsx(10,68): error TS2345: Argument of type 'string | number' is not assignable to parameter of type 'number'.
+  Type 'string' is not assignable to type 'number'.
+src/components/portfolio/FashionStudioPortfolio.tsx(11,68): error TS2345: Argument of type 'string | number' is not assignable to parameter of type 'number'.
+  Type 'string' is not assignable to type 'number'.
+src/components/portfolio/StartupAgencyPortfolio.tsx(9,66): error TS2345: Argument of type 'string | number' is not assignable to parameter of type 'number'.
+  Type 'string' is not assignable to type 'number'.
+src/components/portfolio/StartupAgencyPortfolio.tsx(10,66): error TS2345: Argument of type 'string | number' is not assignable to parameter of type 'number'.
+  Type 'string' is not assignable to type 'number'.
+src/components/portfolio/StartupAgencyPortfolio.tsx(11,67): error TS2345: Argument of type 'string | number' is not assignable to parameter of type 'number'.
+  Type 'string' is not assignable to type 'number'.
+src/hooks/useSkewSlider.ts(3,26): error TS1149: File name 'C:/agntix-nextjs/node_modules/gsap/types/Observer.d.ts' differs from already included file name 'C:/agntix-nextjs/node_modules/gsap/types/observer.d.ts' only in casing.
+  The file is in the program because:
+    Referenced via 'observer.d.ts' from file 'C:/agntix-nextjs/node_modules/gsap/types/index.d.ts'
+    Imported via 'gsap/Observer' from file 'C:/agntix-nextjs/src/hooks/useSkewSlider.ts' with packageId 'gsap/types/Observer.d.ts@3.14.2'
+    Imported via 'gsap/Observer' from file 'C:/agntix-nextjs/src/hooks/useSlideshowPortfolio.ts' with packageId 'gsap/types/Observer.d.ts@3.14.2'
+src/hooks/useSlideshowPortfolio.ts(2,26): error TS1149: File name 'C:/agntix-nextjs/node_modules/gsap/types/Observer.d.ts' differs from already included file name 'C:/agntix-nextjs/node_modules/gsap/types/observer.d.ts' only in casing.
+  The file is in the program because:
+    Referenced via 'observer.d.ts' from file 'C:/agntix-nextjs/node_modules/gsap/types/index.d.ts'
+    Imported via 'gsap/Observer' from file 'C:/agntix-nextjs/src/hooks/useSkewSlider.ts' with packageId 'gsap/types/Observer.d.ts@3.14.2'
+    Imported via 'gsap/Observer' from file 'C:/agntix-nextjs/src/hooks/useSlideshowPortfolio.ts' with packageId 'gsap/types/Observer.d.ts@3.14.2'
+src/pages/case-study/[slug]/page.tsx(20,41): error TS2339: Property 'rendered' does not exist on type 'string[]'.
+src/pages/case-study/[slug]/page.tsx(22,40): error TS2339: Property 'rendered' does not exist on type 'string[]'.
+src/pages/case-study/[slug]/page.tsx(24,45): error TS2339: Property 'rendered' does not exist on type 'string'.
+src/pages/case-study/[slug]/page.tsx(26,39): error TS2339: Property 'rendered' does not exist on type 'string'.
+src/pages/case-study/[slug]/page.tsx(28,39): error TS2339: Property 'rendered' does not exist on type 'string'.
+src/pages/case-study/[slug]/page.tsx(30,37): error TS2339: Property 'rendered' does not exist on type 'string'.
